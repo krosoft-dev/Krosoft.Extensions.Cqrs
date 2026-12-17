@@ -4,7 +4,7 @@
 		<Description>Package pour partager les IPipelineBehavior communes liées à Identity.</Description>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.9.14841" />
+		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.16.15155" />
 		<PackageReference Include="Krosoft.Extensions.Identity.Abstractions" Version="2026.12.11.14939" />
 	</ItemGroup>
 	<ItemGroup>
