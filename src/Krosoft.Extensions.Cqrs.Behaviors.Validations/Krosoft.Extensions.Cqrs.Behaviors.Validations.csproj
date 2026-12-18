@@ -6,7 +6,7 @@
 	<ItemGroup>
 		<PackageReference Include="FluentValidation" Version="12.2.0" />
 		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.16.15155" />
-		<PackageReference Include="Krosoft.Extensions.Validations" Version="2026.12.10.14905" />
+		<PackageReference Include="Krosoft.Extensions.Validations" Version="2026.12.17.15224" />
 	</ItemGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\Krosoft.Extensions.Cqrs.Behaviors\Krosoft.Extensions.Cqrs.Behaviors.csproj" /> 
